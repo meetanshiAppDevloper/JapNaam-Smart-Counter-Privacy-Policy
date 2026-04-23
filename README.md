@@ -1,0 +1,1 @@
+# JapNaam-Smart-Counter-Privacy-Policy
